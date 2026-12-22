@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://curly-snow-97a9.leonamisonob3.workers.dev/sitemap.xml
